@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": -73.4756,
+    "lat": 45.4933
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 273.46,
+    "feels_like": 269.94,
+    "temp_min": 272.51,
+    "temp_max": 274.25,
+    "pressure": 1026,
+    "humidity": 67,
+    "sea_level": 1026,
+    "grnd_level": 1023
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 3.09,
+    "deg": 360
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1795735455,
+  "sys": {
+    "type": 1,
+    "id": 498,
+    "country": "CA",
+    "sunrise": 1795694860,
+    "sunset": 1795727708
+  },
+  "timezone": -18000,
+  "id": 6047861,
+  "name": "Laflèche",
+  "cod": 200
+}

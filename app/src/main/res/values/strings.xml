@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">Travel Companion</string>
+    <string name="selected_text">Selected</string>
+    <string name="back">Back</string>
+    <string name="select_a_destination">Select a destination</string>
+    <string name="select_an_attraction">Select an attraction to view it\'s details</string>
+    <string name="attractions_in">Attractions in %1$s</string>
+    <string name="coordinates">Coordinates: %1$s°, %2$s°</string>
+    <string name="categories">Categories: %1$s</string>
+    <string name="add_fav">Add Favorite</string>
+    <string name="rem_fav">Remove Favorite</string>
+    <string name="empty_attractions_list">No Attractions Here</string>
+    <string name="loading">Loading…</string>
+    <string name="error">Sorry. There was an error.</string>
+    <string name="done_or_not_loading">Done or not Loading</string>
+    <string name="try_again">Try Again</string>
+
+    <string name="about">About</string>
+    <string name="about_text">An app about various locations</string>
+    <string name="catalogue">Catalog</string>
+    <string name="itineraries_label">Itineraries</string>
+    <string name="add_to_itinerary">Add to Itinerary</string>
+    <string name="rename_input_label">Itinerary name</string>
+    <string name="rename_input_button">Rename</string>
+    <string name="rename_input_empty_error">Name can\'t be empty</string>
+    <string name="remove_itinerary">Remove</string>
+    <string name="itinerary_details_empty">Select an itinerary or create one</string>
+    <string name="delete_itinerary">Delete Itinerary</string>
+    <string name="create_itinerary">Create Itinerary</string>
+    <string name="name_input_empty_error">Name can\'t be empty</string>
+    <string name="create_input_label">Itinerary name</string>
+    <string name="itinerary_list_empty">There are no Itineraries</string>
+    <string name="favorites"> Favorites </string>
+    <string name="located_in">Located in %1$s, %2$s</string>
+
+    <string name="weather_header">Current Weather in %1$s</string>
+    <string name="weather_temperature">Temperature: %1$.1f %2$s</string>
+    <string name="weather_description">Description: %1$s</string>
+    <string name="weather_humidity">Humidity: %1$f</string>
+    <string name="weather_image_content_desc">Image of the weather</string>
+
+    <string name="forecast_header">Forecast for %1$s</string>
+    <string name="weather_time">Time: %1$s</string>
+    <string name="weather_toggle">Toggle Weather</string>
+
+    <string name="speech_toggle"> Toggle Speech </string>
+
+    <string name="text_label">Text to read</string>
+    <string name="sample_english" translatable="false">Welcome to the museum courtyard. Look for the stone sundial beside the garden path. Before clocks were common, people used the movement of its shadow to tell the time.</string>
+    <string name="sample_french" translatable="false">Bienvenue dans la cour du musée. Cherchez le cadran solaire en pierre près du sentier. Avant que les horloges soient répandues, les gens observaient son ombre pour connaître l’heure.</string>
+    <string name="load_sample">Load sample for this language</string>
+    <string name="language_english">English</string>
+    <string name="language_french">French</string>
+    <string name="language_selection">Language: %1$s</string>
+    <string name="language_supported">%1$s speech is available.</string>
+    <string name="language_missing_data">Install an offline voice for the language in your device’s text-to-speech settings, then select the language again.</string>
+    <string name="language_unsupported">This engine does not support that language. Choose another language or change your device’s text-to-speech engine.</string>
+    <string name="rate">Speech rate</string>
+    <string name="pitch">Pitch</string>
+    <string name="parameter_value">%1$s: %2$.1f</string>
+    <string name="speak">Speak</string>
+    <string name="stop">Stop</string>
+    <string name="playback_text">Playback text</string>
+    <string name="status_value">Status: %1$s</string>
+    <string name="status_initializing">Initializing</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_queued">Queued</string>
+    <string name="status_speaking">Speaking</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_error">Error</string>
+    <string name="connected_engine">Engine: %1$s</string>
+    <string name="default_engine">System default engine: %1$s</string>
+    <string name="voice">Selected voice: %1$s</string>
+    <string name="error_empty_text">Enter text or load a sample to enable Speak.</string>
+    <string name="error_text_too_long">Text too long. can not read.</string>
+    <string name="error_no_engine">No speech engine is available. Enable or install one in your device’s text-to-speech settings, then reopen the app.</string>
+    <string name="error_initialization">Could not start the speech engine. Check your device’s text-to-speech settings, then reopen the app.</string>
+    <string name="error_parameters">Could not apply the speech settings. Adjust the rate or pitch and try again.</string>
+    <string name="error_queue">Could not queue speech. Try Speak again.</string>
+    <string name="error_stop">Could not stop speech. Try stopping again.</string>
+    <string name="error_playback">Speech could not finish. Check the voice in your text-to-speech settings, then try again.</string>
+    <string name="voice_err">There was an error getting the voice</string>
+    <string name="favorited">Favorited</string>
+    <string name="not_favorited">Not favorited</string>
+    <string name="view_in_maps_button_text">View in maps</string>
+    <string name="open_maps_error">Failed to open maps</string>
+    <string name="confirm_resolved_place">Confirm</string>
+    <string name="resolved_place_partial_match">Partial match</string>
+    <string name="destination_unavailable">Destination Unavailable</string>
+    <string name="country_unavailable">Country Unavailable</string>
+    <string name="coordinates_unavailable">Coordinates Unavailable</string>
+    <string name="search_for_a_destination">Search for a destination</string>
+    <string name="search_button">Search</string>
+    <string name="country_code_optional">Country Code (Optional)</string>
+    <string name="code_input_error_message">Code must be exactly 2 characters long</string>
+    <string name="settings">Settings</string>
+    <string name="use_celsius">Use Celsius</string>
+    <string name="use_celsius_description">Turn off to use Fahrenheit.</string>
+    <string name="show_categories">Show categories</string>
+    <string name="show_categories_description">Display categories on attraction cards.</string>
+    <string name="settings_read_error">Cannot read saved settings. Restart the app to retry.</string>
+    <string name="settings_write_error">Could not save setting. Try again.</string>
+    <string name="image_unavailable">Image unavailable</string>
+    <string name="destination_not_found">Destination not found</string>
+    <string name="attraction_image_content_desc">Image of the attraction</string>
+</resources>
